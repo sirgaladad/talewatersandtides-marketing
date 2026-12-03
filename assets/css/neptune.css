@@ -498,3 +498,4 @@
   .np .np-vs-card b, .np .np-vs-card li span, .np .np-stake span, .np .np-why-note { color: #111 !important; }
   .np .np-vs-now b, .np .np-vs-now .np-ic, .np .np-stake b { color: var(--gold-ink) !important; }
 }
+@media print { .np-wait i { background: #9aa3ad !important; } .np-wait-gold i { background: #d4a843 !important; } }
