@@ -51,7 +51,7 @@
   var CHARTS = {
     reach: {
       title: 'U.S. visitors per month, 2026',
-      kpi: ['13x', 'more U.S. visitors in two months'],
+      kpi: ['13x', 'U.S. visitors a month, 63 to 843'],
       story: 'Growth began with in-person selling on October 21.',
       rows: [['Sep', 63], ['Oct', 425], ['Nov 1 to 23', 843]]
     },
@@ -152,22 +152,26 @@
 
   /* ---- reveal on scroll: chart bars and the 2018 / 2019 wait bars ---- */
   var waits = document.getElementById('np-waits');
-  function showWaits() {
-    [].forEach.call(waits.querySelectorAll('i[data-w]'), function (i) { i.style.width = i.getAttribute('data-w') + '%'; });
+  var cost = document.getElementById('np-cost');
+  function showBars(el) {
+    [].forEach.call(el.querySelectorAll('i[data-w]'), function (i) { i.style.width = i.getAttribute('data-w') + '%'; });
   }
+  function showWaits() { if (waits) showBars(waits); }
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
         if (e.target === chart) { chartSeen = true; grow(); }
-        if (e.target === waits) showWaits();
+        if (e.target === waits || e.target === cost) showBars(e.target);
         io.unobserve(e.target);
       });
     }, { threshold: 0.25 });
     if (chart) io.observe(chart);
     if (waits) io.observe(waits);
+    if (cost) io.observe(cost);
   } else {
     chartSeen = true; if (chart) grow();
     if (waits) showWaits();
+    if (cost) showBars(cost);
   }
 })();
