@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Removed
+- `competitive-dashboard.html` — the public copy of the PFG competitive dashboard, frozen since early July. The watch now lives in the Pocket Fishing Guide repo as data (`data/competitive/`) behind the admin-only `/admin/competitive` page ([pocket-fishing-guide#1465](https://github.com/sirgaladad/pocket-fishing-guide/pull/1465)). Closes #83.
+
 ### Added
 - `/neptune/` — the 2026 Neptune Awards entry page (Best Use of AI) for Pocket Fishing Guide: the R3 thesis, what the app is and who it serves, interactive scenes (dam release, species bite windows, towing), the video game, card game and tackle box, live local business listings with their funnel, U.S. visitor and output charts with table views, how AI builds, markets and teaches, the human gate on each AI task, and the marine-sports roadmap. Facts and sources are in the README table. Files: `neptune/index.html`, `assets/css/neptune.css`, `assets/js/neptune.js`, `assets/neptune/`; `/neptune/` added to `sitemap.xml`.
 - `.github/workflows/static.yml` — build and deploy are separate jobs, so the deploy no longer misses the Pages artifact.
