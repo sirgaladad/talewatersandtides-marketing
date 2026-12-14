@@ -122,7 +122,7 @@
 
 /* ---------- print: the page doubles as the entry PDF ---------- */
 @media print {
-  .nav, .skip, .np-water, .np-toggle, .np-turn, .btn-row, .footer, .np-name-note, .np-chips { display: none !important; }
+  .nav, .skip, .np-water, .np-toggle, .np-turn, .btn-row, .footer, .np-name-note { display: none !important; }
   body.np { background: #fff; color: #111; }
   .np .h1, .np .h2, .np .h3, .np p, .np li, .np b, .np .lede, .np .muted, .np figcaption { color: #111 !important; }
   .np .eyebrow, .np .label, .np-proof b, .np-stat b { color: var(--gold-ink) !important; }
@@ -164,16 +164,6 @@
 .np-rank-note { max-width: 720px; margin: 22px 0 0; color: var(--text-2); }
 
 /* ---------- picture stages ---------- */
-.np-stages { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; }
-.np-stage { margin: 0; border-radius: var(--radius); overflow: hidden; background: var(--panel); border: 1px solid rgba(245, 240, 232, 0.14); display: flex; flex-direction: column; }
-.np-stage > img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; transition: opacity 0.25s; }
-.np-stage > img.is-swap { opacity: 0; }
-.np-stage figcaption { padding: 18px 20px 22px; display: grid; gap: 12px; }
-.np-stage .label { margin: 0; color: var(--gold); }
-.np-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.np-chip { font: 500 14px var(--f-body); color: var(--text-2); background: transparent; border: 1px solid var(--line-3); border-radius: 99px; padding: 8px 14px; cursor: pointer; }
-.np-chip:hover { border-color: var(--gold); color: var(--text); }
-.np-chip[aria-pressed='true'] { background: var(--gold); border-color: var(--gold); color: var(--navy); }
 .np-cap { margin: 0; font-size: 18px; color: var(--text); min-height: 1.6em; }
 
 /* ---------- play: game, cards, tackle ---------- */
@@ -335,7 +325,7 @@
 
 /* ---------- print: light surfaces for everything added after the first print block ---------- */
 @media print {
-  .np-next, .np-partners, .np-pillars li, .np-biz li, .np-brandline, .np-nextgrid .card, .np-fun, .np-stage, .np-play-art { background: #fff !important; border-color: #ccc !important; backdrop-filter: none !important; }
+  .np-next, .np-partners, .np-pillars li, .np-biz li, .np-brandline, .np-nextgrid .card, .np-fun, .np-play-art { background: #fff !important; border-color: #ccc !important; backdrop-filter: none !important; }
   .np .np-wave, .np .np-claim-sub, .np .np-belief, .np .np-pillars b, .np .np-pillars span, .np .np-rows li, .np .np-biz b, .np .np-brandline b, .np .np-duo b, .np .np-stats span, .np .np-cap, .np .np-doors li { color: #111 !important; }
   .np .np-ic, .np .np-stats b, .np .np-learning, .np .np-biz li > span, .np .np-doors .mono, .np .np-fun-gold b { color: var(--gold-ink) !important; }
   .np-sport { break-inside: avoid; }
