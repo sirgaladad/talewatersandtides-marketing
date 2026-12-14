@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+- `/neptune/` leads with R3: the hero says Pocket Fishing Guide is a working R3 platform any state can run (meta and Open Graph text to match); the 2019 versus 2026 block is framed as one pattern, live data on the water made useful, first for the boat show and now for R3, with cost shown as why a state or business can afford to run it; the builder note says what the 2019 app did (minute-by-minute water taxi times, Boating Industry, November 2018).
+
 ### Removed
 - `/neptune/` — the "Creative examples" scene picker (dam state, species and towing chips that swapped in illustrations, not app screens) and its "In the app" menu link. It added a click without showing a judge anything about the app or the use of AI. Its script, styles and ten now-unused images in `assets/neptune/` are gone.
 
