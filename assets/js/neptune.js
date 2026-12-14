@@ -115,29 +115,6 @@
   });
   draw(current);
 
-  /* ---- picture stages: chips swap the scene and its caption ---- */
-  [].forEach.call(document.querySelectorAll('[data-pick]'), function (stage) {
-    var img = stage.querySelector('[data-pick-img]');
-    var cap = stage.querySelector('[data-pick-cap]');
-    var chips = [].slice.call(stage.querySelectorAll('.np-chip'));
-    chips.forEach(function (chip) {
-      // Warm the next image so the swap does not flash.
-      chip.addEventListener('pointerenter', function () { new Image().src = chip.getAttribute('data-src'); }, { once: true });
-      chip.addEventListener('click', function () {
-        chips.forEach(function (o) { o.setAttribute('aria-pressed', String(o === chip)); });
-        var apply = function () {
-          img.src = chip.getAttribute('data-src');
-          img.alt = chip.getAttribute('data-alt');
-          img.classList.remove('is-swap');
-        };
-        if (cap) cap.textContent = chip.getAttribute('data-cap');
-        if (reduce) { apply(); return; }
-        img.classList.add('is-swap');
-        setTimeout(apply, 220);
-      });
-    });
-  });
-
   /* ---- flip cards ---- */
   [].forEach.call(document.querySelectorAll('.np-flip'), function (card) {
     card.addEventListener('click', function () {
