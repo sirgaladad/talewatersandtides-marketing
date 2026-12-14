@@ -51,7 +51,7 @@
   var CHARTS = {
     reach: {
       title: 'U.S. visitors per month, 2026',
-      kpi: ['13x', 'U.S. visitors a month, 63 to 843'],
+      kpi: ['13x', 'U.S. visitors: 63 in September, 843 for November 1 to 23'],
       story: 'Growth began with in-person selling on October 21.',
       rows: [['Sep', 63], ['Oct', 425], ['Nov 1 to 23', 843]]
     },
@@ -148,6 +148,12 @@
   /* ---- printing: the page doubles as the entry PDF, so open the tables first ---- */
   window.addEventListener('beforeprint', function () {
     [].forEach.call(document.querySelectorAll('details.np-table'), function (d) { d.open = true; });
+    // Bars are sized on scroll; size them now, without the transition, so a PDF made from the top still shows them.
+    [waits, cost].forEach(function (el) {
+      if (!el) return;
+      [].forEach.call(el.querySelectorAll('i[data-w]'), function (i) { i.style.transition = 'none'; });
+      showBars(el);
+    });
   });
 
   /* ---- reveal on scroll: chart bars and the 2018 / 2019 wait bars ---- */
