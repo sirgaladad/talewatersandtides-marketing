@@ -51,7 +51,7 @@
   var CHARTS = {
     reach: {
       title: 'U.S. visitors per month, 2026',
-      kpi: ['13x', 'U.S. visitors a month, 63 to 843'],
+      kpi: ['13x', 'U.S. visitors: 63 in September, 843 for November 1 to 23'],
       story: 'Growth began with in-person selling on October 21.',
       rows: [['Sep', 63], ['Oct', 425], ['Nov 1 to 23', 843]]
     },
@@ -115,29 +115,6 @@
   });
   draw(current);
 
-  /* ---- picture stages: chips swap the scene and its caption ---- */
-  [].forEach.call(document.querySelectorAll('[data-pick]'), function (stage) {
-    var img = stage.querySelector('[data-pick-img]');
-    var cap = stage.querySelector('[data-pick-cap]');
-    var chips = [].slice.call(stage.querySelectorAll('.np-chip'));
-    chips.forEach(function (chip) {
-      // Warm the next image so the swap does not flash.
-      chip.addEventListener('pointerenter', function () { new Image().src = chip.getAttribute('data-src'); }, { once: true });
-      chip.addEventListener('click', function () {
-        chips.forEach(function (o) { o.setAttribute('aria-pressed', String(o === chip)); });
-        var apply = function () {
-          img.src = chip.getAttribute('data-src');
-          img.alt = chip.getAttribute('data-alt');
-          img.classList.remove('is-swap');
-        };
-        if (cap) cap.textContent = chip.getAttribute('data-cap');
-        if (reduce) { apply(); return; }
-        img.classList.add('is-swap');
-        setTimeout(apply, 220);
-      });
-    });
-  });
-
   /* ---- flip cards ---- */
   [].forEach.call(document.querySelectorAll('.np-flip'), function (card) {
     card.addEventListener('click', function () {
@@ -148,6 +125,12 @@
   /* ---- printing: the page doubles as the entry PDF, so open the tables first ---- */
   window.addEventListener('beforeprint', function () {
     [].forEach.call(document.querySelectorAll('details.np-table'), function (d) { d.open = true; });
+    // Bars are sized on scroll; size them now, without the transition, so a PDF made from the top still shows them.
+    [waits, cost].forEach(function (el) {
+      if (!el) return;
+      [].forEach.call(el.querySelectorAll('i[data-w]'), function (i) { i.style.transition = 'none'; });
+      showBars(el);
+    });
   });
 
   /* ---- reveal on scroll: chart bars and the 2018 / 2019 wait bars ---- */
