@@ -341,6 +341,7 @@ ${earlier.map((it) => `    <li id="issue-${esc(it.id)}"><span class="mono">${esc
 ${footer}
 
 <script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/copyright-year.js" defer></script>
 </body>
 </html>
 `;
