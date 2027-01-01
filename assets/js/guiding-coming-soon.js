@@ -23,8 +23,8 @@
     status.dataset.state = '';
     var requestedIntent = intent.value;
     var message = [
-      'Guides early interest — November 2026 launch',
-      'Intent: ' + (requestedIntent === 'trip' ? 'Request a November trip' : 'Launch updates'),
+      'Guides early interest — trip request',
+      'Intent: ' + (requestedIntent === 'trip' ? 'Request a trip' : 'Launch updates'),
       'Preferred water: ' + form.elements.water.value,
       'Notes: ' + form.elements.notes.value.trim(),
       'Consent: email about this request and guided-trip launch; checked at ' + new Date().toISOString(),

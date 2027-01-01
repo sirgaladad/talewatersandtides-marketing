@@ -9,7 +9,7 @@
 - [Fractional AI and MarTech lead](https://talewatersandtides.com/fractional-ai-martech/): One quarter embedded with a marketing or operations leader: stack audit, ranked use cases, two to four in production with approval gates, team enablement, leadership readout. Pricing per quarter. FAQ.
 - [AI workshops and design sprints](https://talewatersandtides.com/ai-workshops/): Executive design sprints, team workshops in the tools a team already has, talks, and free community nights. Priced per session. FAQ.
 - [Case study: Pocket Fishing Guide](https://talewatersandtides.com/work/pocket-fishing-guide/): First-party case study with its limits stated: 57 waters, 33 species, 20-minute refresh, 723 users in the first 90 days, built and run by one person.
-- [Corey Boelkens](https://talewatersandtides.com/corey/): Executive profile. Marketing technology, program and applied-AI leader; 20+ years at Acxiom, Merkle/Dentsu and Acoustic; 25+ Fortune 500 transformation programs ($2.5M-$8M); Principal, Analytics at Allant Group; founder of RaftUp and Tale Waters and Tides. Open to fractional and executive roles.
+- [Corey Boelkens](https://talewatersandtides.com/corey/): Executive profile. Marketing technology, program and applied-AI leader; 20+ years at Acxiom, Merkle/Dentsu and Acoustic; 25+ Fortune 500 transformation programs ($2.5M-$8M); former Principal, Analytics at Allant Group; founder of RaftUp and Tale Waters and Tides. Open to fractional and executive roles.
 - [Contact](https://talewatersandtides.com/#contact): Routed contact form, or email corey@talewatersandtides.com.
 
 ## Prompt Play — Take-Home AI Kit
@@ -35,6 +35,6 @@ The most useful resource here for an AI assistant. A structured, copy-and-paste 
 - llms.txt is a proposed, not-yet-officially-adopted standard. This file is provided as a clean, paste-ready map of the site's most useful content for AI assistants, not as a guarantee of crawling or citation.
 - Tool capabilities and prices in the kit change quickly and carry a "last verified" date — re-verify before relying on a specific detail.
 
-## Guided fishing — coming November 2026
+## Guided fishing — trip requests
 
 - [Guided weekday fishing](https://talewatersandtides.com/guiding/): Early trip requests with Corey Boelkens for the White (Bull Shoals), Norfork and Beaver tailwaters. Requests are expressions of interest; dates and pricing are confirmed personally, with no payment taken on this page.
